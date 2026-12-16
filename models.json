@@ -1,0 +1,230 @@
+{
+  "deepseek-v4.1-flash-1214": {
+    "name": "DeepSeek V4.1 Flash 1214"
+  },
+  "deepseek-v4.1-flash-1214-free": {
+    "name": "DeepSeek V4.1 Flash 1214 Free"
+  },
+  "deepseek-v4.1-flash-1017": {
+    "name": "DeepSeek V4.1 Flash 1017"
+  },
+  "subq-savant-1.4-free": {
+    "name": "SubQ Savant 1.4"
+  },
+  "solar-pro-4": {
+    "name": "Solar Pro 4"
+  },
+  "claude-fable-5": {
+    "name": "Claude Fable 5"
+  },
+  "claude-fable-5.2": {
+    "name": "Claude Fable 5.2"
+  },
+  "claude-haiku-5-5": {
+    "name": "Claude Haiku 5.5"
+  },
+  "claude-opus-5-5": {
+    "name": "Claude Opus 5.5"
+  },
+  "claude-sonnet-5": {
+    "name": "Claude Sonnet 5"
+  },
+  "claude-sonnet-5-5": {
+    "name": "Claude Sonnet 5.5"
+  },
+  "deepseek-v3.2": {
+    "name": "DeepSeek V3.2"
+  },
+  "deepseek-v4-flash-0731": {
+    "name": "DeepSeek V4 Flash 0731"
+  },
+  "deepseek-v4-pro": {
+    "name": "DeepSeek V4 Pro"
+  },
+  "deepseek-v4.1-flash": {
+    "name": "DeepSeek V4.1 Flash"
+  },
+  "deepseek-v4.1-flash-1017-uncensored": {
+    "name": "DeepSeek V4.1 Flash 1017 Uncensored"
+  },
+  "deepseek-v4.1-flash-1214-uncensored": {
+    "name": "DeepSeek V4.1 Flash 1214 Uncensored"
+  },
+  "deepseek-v4.1-flash-abliterated-fast": {
+    "name": "DeepSeek V4.1 Flash Abliterated Fast"
+  },
+  "deepseek-v4.1-flash-heretic-thinking": {
+    "name": "DeepSeek V4.1 Flash Heretic Thinking"
+  },
+  "deepseek-v4.1-flash-ultrafast": {
+    "name": "DeepSeek V4.1 Flash Ultrafast"
+  },
+  "doubao-seed-2.1-lite": {
+    "name": "Doubao Seed 2.1 Lite"
+  },
+  "doubao-seed-2.1-pro": {
+    "name": "Doubao Seed 2.1 Pro"
+  },
+  "ergo": {
+    "name": "Ergo"
+  },
+  "gemini-3.1-flash-lite-preview": {
+    "name": "Gemini 3.1 Flash Lite Preview"
+  },
+  "gemini-3.5-flash": {
+    "name": "Gemini 3.5 Flash"
+  },
+  "gemini-3.5-flash-lite": {
+    "name": "Gemini 3.5 Flash Lite"
+  },
+  "gemini-3.6-flash": {
+    "name": "Gemini 3.6 Flash"
+  },
+  "gemini-4-carbon": {
+    "name": "Gemini 4 Carbon"
+  },
+  "gemini-4-hydrogen": {
+    "name": "Gemini 4 Hydrogen"
+  },
+  "gemini-4-neon": {
+    "name": "Gemini 4 Neon"
+  },
+  "gemma-4-26b-a4b-uncensored": {
+    "name": "Gemma 4 26B Uncensored"
+  },
+  "gemma-4-31b-it": {
+    "name": "Gemma 4 31B It"
+  },
+  "glm-4.7-flash-heretic": {
+    "name": "GLM 4.7 Flash Heretic"
+  },
+  "glm-5.2": {
+    "name": "GLM 5.2"
+  },
+  "glm-5.3": {
+    "name": "GLM 5.3"
+  },
+  "glm-5.3-flash": {
+    "name": "GLM 5.3 Flash"
+  },
+  "glm-5.3-flash-uncensored": {
+    "name": "GLM 5.3 Flash Uncensored"
+  },
+  "glm-5.3-uncensored": {
+    "name": "GLM 5.3 Uncensored"
+  },
+  "glm-5.4": {
+    "name": "GLM 5.4"
+  },
+  "gpt-5.6-sol": {
+    "name": "GPT 5.6 Sol"
+  },
+  "gpt-5.6-terra": {
+    "name": "GPT 5.6 Terra"
+  },
+  "gpt-6-astra": {
+    "name": "GPT 6 Astra"
+  },
+  "gpt-6-luna": {
+    "name": "GPT-6 Luna"
+  },
+  "gpt-6-sol": {
+    "name": "GPT 6 Sol"
+  },
+  "gpt-6.1-sol": {
+    "name": "GPT-6.1 Sol"
+  },
+  "gpt-6.1-terra": {
+    "name": "GPT-6.1 Terra"
+  },
+  "gpt-6.2-astra": {
+    "name": "GPT-6.2 Astra"
+  },
+  "gpt-6.2-sol": {
+    "name": "GPT-6.2 Sol"
+  },
+  "gpt-6.3-astra": {
+    "name": "GPT-6.3 Astra"
+  },
+  "gpt-oss-120b": {
+    "name": "GPT-OSS 120B"
+  },
+  "gpt-oss-20b": {
+    "name": "GPT-OSS 20B"
+  },
+  "grok-4.7": {
+    "name": "Grok 4.7"
+  },
+  "hy4-flash": {
+    "name": "Hy4 Flash"
+  },
+  "inkling-2-mini": {
+    "name": "Inkling 2 Mini"
+  },
+  "kimi-k2.6": {
+    "name": "Kimi K2.6"
+  },
+  "kimi-k3.1-pro-uncensored": {
+    "name": "Kimi K3.1 Pro Uncensored"
+  },
+  "ling-3.2-flash-uncensored": {
+    "name": "Ling 3.2 Flash Uncensored"
+  },
+  "mimo-v2.6-flash-abliterated": {
+    "name": "Mimo V2.6 Flash Abliterated"
+  },
+  "minimax-m3.1-flash": {
+    "name": "Minimax M3.1 Flash"
+  },
+  "mistral-small-3.2-24b": {
+    "name": "Mistral Small 3.2 24B"
+  },
+  "muse-ember": {
+    "name": "Muse Ember"
+  },
+  "nemotron-3.5-lightning-30b": {
+    "name": "Nemotron 3.5 Lightning 30B"
+  },
+  "nemotron-3.5-super-vl-120b": {
+    "name": "Nemotron 3.5 Super VL 120B"
+  },
+  "qwen3-coder-next-80b": {
+    "name": "Qwen3 Coder Next 80B"
+  },
+  "qwen3-vl-30b-a3b-instruct": {
+    "name": "Qwen3 VL 30B A3B Instruct"
+  },
+  "qwen3.7-flash": {
+    "name": "Qwen 3.7 Flash"
+  },
+  "qwen3.8-27b": {
+    "name": "Qwen3.8 27B"
+  },
+  "qwen3.8-27b-abliterated": {
+    "name": "Qwen3.8 27B Abliterated"
+  },
+  "qwen3.8-27b-uncensored": {
+    "name": "Qwen 3.8 27B Uncensored"
+  },
+  "qwen3.8-flash": {
+    "name": "Qwen3.8 Flash"
+  },
+  "qwen3.8-max": {
+    "name": "Qwen3.8 Max"
+  },
+  "qwen4-35b-a3b": {
+    "name": "Qwen4 35B A3B"
+  },
+  "qwen4-35b-a3b-uncensored": {
+    "name": "Qwen4 35B A3B Uncensored"
+  },
+  "qwen4-35b-abliterated": {
+    "name": "Qwen4 35B Abliterated"
+  },
+  "qwen4-max": {
+    "name": "Qwen 4 Max"
+  },
+  "runcomputer/plan": {
+    "name": "Runcomputer Plan (Token Plan)"
+  }
+}

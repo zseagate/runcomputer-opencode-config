@@ -1,0 +1,15 @@
+// Runcomputer -> OpenCode provider 配置块模板（手动 API Key 模式）
+// 由 scripts/setup.sh 自动填入 Key 和模型列表后合并进 opencode.jsonc（用 START/END 标记定位，幂等替换）
+// __RUNCOMPUTER_API_KEY__ 是占位符，仓库里不含真实 Key；安装时由脚本替换
+// 模型列表来自 models.json（Runcomputer 官网目录，共 76 个文本/TokenPlan 模型）
+{
+  "runcomputer": {
+    "name": "Runcomputer",
+    "package": "@opencode/ai/providers/openai-compatible",
+    "settings": {
+      "baseURL": "https://api.runcomputer.id/v1",
+      "apiKey": "__RUNCOMPUTER_API_KEY__"
+    },
+    "models": {}
+  }
+}
